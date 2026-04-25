@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Live Chat</name>
+   <tag></tag>
+   <elementGuidId>d0f672ed-3f38-46ad-ba44-0077ed356015</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='service']/div[4]/div[2]/div/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Live Chat&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>665354c8-dab6-4066-b623-da546a11f9a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>itemprop</name>
+      <type>Main</type>
+      <value>event</value>
+      <webElementGuid>40425a77-ed63-4f2d-b9c4-5931b04321b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://goo.gl/WUsng2</value>
+      <webElementGuid>b0f9528b-09ab-41ca-9619-6bba62d67a43</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn card-button</value>
+      <webElementGuid>59dcf889-e027-40ff-9c0f-b5aeef5d1823</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>target</name>
+      <type>Main</type>
+      <value>_blank</value>
+      <webElementGuid>1e33f94a-3a76-42da-baa8-44d329a9cadf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Live Chat</value>
+      <webElementGuid>4438c41a-84bc-407c-8a8e-798217f97e84</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;service&quot;)/div[@class=&quot;col-tn-12 col-xs-6 col-sm-4 col-lg-2 text-center card-service&quot;]/div[@class=&quot;card-service-front text-center&quot;]/div[@class=&quot;btn-container&quot;]/a[@class=&quot;btn card-button&quot;]</value>
+      <webElementGuid>646e47b1-86f4-4b81-b8e1-31ca5dbf6d46</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='service']/div[4]/div[2]/div/a</value>
+      <webElementGuid>22d07538-6999-40d7-ac44-a8843fcb7d63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'Live Chat')]</value>
+      <webElementGuid>6487f65a-5194-4241-9b3e-774b8fcdcd36</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='KONSULTASI 24 JAM'])[1]/following::a[1]</value>
+      <webElementGuid>5fcc991a-c49f-4f12-9100-1091ccd88bf8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selengkapnya'])[3]/following::a[1]</value>
+      <webElementGuid>92c125e4-26a4-47af-b53d-8b3b8d263d29</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='VIDEO DOKTER24'])[1]/preceding::a[1]</value>
+      <webElementGuid>9c552c0d-308d-4b36-baa1-71d217ede1e3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selengkapnya'])[4]/preceding::a[1]</value>
+      <webElementGuid>9d98d4de-bcc6-4b84-b8f7-40b676078e40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Live Chat']/parent::*</value>
+      <webElementGuid>d5944e6c-003c-4b83-91ac-b72f2c3ec957</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://goo.gl/WUsng2')]</value>
+      <webElementGuid>82d09152-cb52-468e-a7d6-37460a2324e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[2]/div/a</value>
+      <webElementGuid>bdf4bca1-22b0-451a-b2fd-aa1113f89afc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://goo.gl/WUsng2' and (text() = 'Live Chat' or . = 'Live Chat')]</value>
+      <webElementGuid>d5cc3fbb-1ee7-4947-8121-1693aad9307b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

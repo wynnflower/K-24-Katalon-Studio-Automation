@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_customercarek24.co.id</name>
+   <tag></tag>
+   <elementGuidId>6a6eb150-ae52-41e9-b003-7a4732f2f561</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='service']/div[9]/div[2]/div/a[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot; customercare@k24.co.id&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>42a852e3-a48f-41ee-bf71-fb4755634a97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>itemprop</name>
+      <type>Main</type>
+      <value>email</value>
+      <webElementGuid>ae44cf2b-c046-4220-860d-54f4364728d9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>mailto:customercare@k24.co.id</value>
+      <webElementGuid>2ca0fbce-d3ec-46fb-904a-2d562df23302</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn card-button margin-top-mini</value>
+      <webElementGuid>30c426c2-db7b-4d9c-afca-ef9846f35c47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>  customercare@k24.co.id</value>
+      <webElementGuid>f572f25d-3230-4883-8685-2cdb7c8f2184</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;service&quot;)/div[@class=&quot;col-tn-12 col-xs-6 col-sm-4 col-lg-2 text-center card-service&quot;]/div[@class=&quot;card-service-front text-center&quot;]/div[@class=&quot;btn-container&quot;]/a[@class=&quot;btn card-button margin-top-mini&quot;]</value>
+      <webElementGuid>3269bc52-55f7-4ed5-9f86-37b97d5e14d4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='service']/div[9]/div[2]/div/a[2]</value>
+      <webElementGuid>d11fca48-9904-42f5-a512-2b99adc06c99</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'customercare@k24.co.id')]</value>
+      <webElementGuid>2431270d-b7ac-41a5-9330-87bffd9f5f9c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='LAYANAN PELANGGAN'])[1]/following::a[2]</value>
+      <webElementGuid>8a17b9b2-498c-4374-ba82-a13d0395cfa5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selengkapnya'])[7]/following::a[2]</value>
+      <webElementGuid>f9268472-42c2-499e-ae2e-09be68703859</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='MAJALAH INSPIRASI SEHAT'])[1]/preceding::a[1]</value>
+      <webElementGuid>48cc6829-238c-44f5-acef-aa18aea41a46</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selengkapnya'])[8]/preceding::a[1]</value>
+      <webElementGuid>25538539-b2f6-466a-8257-6c4c1e1211d0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'mailto:customercare@k24.co.id')]</value>
+      <webElementGuid>08379a3d-bd4b-4f23-b3e3-a57a1a810950</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/a[2]</value>
+      <webElementGuid>dd89db3b-6306-4105-8494-9fc273b92128</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'mailto:customercare@k24.co.id' and (text() = '  customercare@k24.co.id' or . = '  customercare@k24.co.id')]</value>
+      <webElementGuid>ac574fd3-fc67-40cf-9236-4165a39c1515</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

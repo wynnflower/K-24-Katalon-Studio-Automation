@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Selengkapnya_1_2_3</name>
+   <tag></tag>
+   <elementGuidId>b5ab19b5-1b82-4110-9e65-744f99c2f8b1</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='service']/div[5]/div[2]/div/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#service div >> internal:has-text=&quot;VIDEO DOKTER24 Temukan berbagai solusi dan tips kesehatan yang ampuh dari dokter&quot;i >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>5f78b216-6015-4629-ba87-6c7c5eca012f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>itemprop</name>
+      <type>Main</type>
+      <value>event</value>
+      <webElementGuid>fb055623-c3f7-42aa-8b00-df4b1f501af8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>target</name>
+      <type>Main</type>
+      <value>_blank</value>
+      <webElementGuid>ffc0ebce-815c-4a15-9173-fe19fcba2185</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://www.youtube.com/c/Dokter24</value>
+      <webElementGuid>934000a8-a789-4bf3-bd1b-e14e78335a36</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn card-button</value>
+      <webElementGuid>2e4b0dd3-1cfc-40e0-87a1-8f6aee414d2e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                        Selengkapnya                                    </value>
+      <webElementGuid>9d75c51f-0348-4ca4-b0e7-c8016800fbc2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;service&quot;)/div[@class=&quot;col-tn-12 col-xs-6 col-sm-4 col-lg-3 text-center card-service&quot;]/div[@class=&quot;card-service-front text-center&quot;]/div[@class=&quot;btn-container&quot;]/a[@class=&quot;btn card-button&quot;]</value>
+      <webElementGuid>b88a8190-ccc6-4221-9586-d1a9be54c3ab</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='service']/div[5]/div[2]/div/a</value>
+      <webElementGuid>5f09df45-2f97-4b46-8f10-ce71f5b36d2b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>(//a[contains(text(),'Selengkapnya')])[5]</value>
+      <webElementGuid>f968d566-e7a2-4ca5-b4c2-4cd0bc249612</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='VIDEO DOKTER24'])[1]/following::a[1]</value>
+      <webElementGuid>206afd25-9dc1-4622-98f2-972a22aafc15</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Live Chat'])[1]/following::a[1]</value>
+      <webElementGuid>be7c4064-b202-4a6f-b104-65d70902b0bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PROMO TERBARU'])[1]/preceding::a[1]</value>
+      <webElementGuid>14217483-c6b0-493a-b343-f33465f4c8f5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Selengkapnya'])[5]/preceding::a[1]</value>
+      <webElementGuid>c42e835d-960e-4a50-9934-175725fb1d63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, 'https://www.youtube.com/c/Dokter24')])[3]</value>
+      <webElementGuid>b7e34857-f592-48eb-ab71-2ba2582ac4bd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div[2]/div/a</value>
+      <webElementGuid>628aef4f-c8c9-420d-9740-78d180b4b981</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://www.youtube.com/c/Dokter24' and (text() = '
+                                        Selengkapnya                                    ' or . = '
+                                        Selengkapnya                                    ')]</value>
+      <webElementGuid>f5efb037-9f2d-4a6d-b6fb-ddc32043a529</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
